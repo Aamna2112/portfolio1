@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aamna Haveri - B.Tech CSE AI & Data Science Student at AMET University. Portfolio showcasing skills in Python, AI/ML, and Web Development.">
+    <meta name="keywords" content="Aamna Haveri, Portfolio, AI, Data Science, Python, Web Developer, AMET University">
+    <meta name="author" content="Aamna Haveri">
+    <meta property="og:title" content="Aamna Haveri - Portfolio">
+    <meta property="og:description" content="B.Tech CSE (AI & Data Science) Student | Passionate about AI, ML, and Software Development">
+    <meta property="og:type" content="website">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Aamna Haveri | Portfolio</title>
+</head>
+<body>
+
+    <!-- ========== LOADING SCREEN ========== -->
+    <div id="loader" class="loader" role="status" aria-label="Loading">
+        <div class="loader-content">
+            <div class="loader-ring"></div>
+            <div class="loader-text">A<span class="accent">H</span></div>
+        </div>
+    </div>
+
+    <!-- ========== CUSTOM CURSOR ========== -->
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-outline" aria-hidden="true"></div>
+
+    <!-- ========== SCROLL PROGRESS ========== -->
+    <div class="scroll-progress" role="progressbar" aria-label="Scroll progress">
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- ========== PARTICLE BACKGROUND ========== -->
+    <canvas id="particleCanvas" class="particle-canvas" aria-hidden="true"></canvas>
+
+    <!-- ========== NAVIGATION ========== -->
+    <header class="header" id="header" role="banner">
+        <nav class="navbar container" role="navigation" aria-label="Main navigation">
+            <a href="#home" class="nav-logo" aria-label="Home">
+                <span class="logo-text">Aamna<span class="accent">.</span></span>
+            </a>
+
+            <ul class="nav-menu" id="navMenu" role="menubar">
+                <li class="nav-item" role="none">
+                    <a href="#home" class="nav-link active" role="menuitem" data-nav>Home</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#about" class="nav-link" role="menuitem" data-nav>About</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#skills" class="nav-link" role="menuitem" data-nav>Skills</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#projects" class="nav-link" role="menuitem" data-nav>Projects</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#resume" class="nav-link" role="menuitem" data-nav>Resume</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#contact" class="nav-link" role="menuitem" data-nav>Contact</a>
+                </li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main>
+
+        <!-- ===== HERO SECTION ===== -->
+        <section id="home" class="hero section" aria-label="Hero section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span>Open to Internship Opportunities</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Aamna Haveri</span>
+                    </h1>
+                    
+                    <div class="hero-role">
+                        <span class="static-text">I'm a </span>
+                        <span class="typing-text" id="typingText"></span>
+                        <span class="typing-cursor">|</span>
+                    </div>
+                    
+                    <p class="hero-description">
+                        B.Tech CSE (AI & Data Science) student passionate about building intelligent solutions 
+                        and crafting beautiful digital experiences. Actively seeking internship opportunities 
+                        in Software Development, AI/ML, and Data Science.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Contact Me
+                        </a>
+                        <a href="#resume" class="btn btn-outline">
+                            <i class="fas fa-file-alt"></i> View Resume
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://www.linkedin.com/in/aamna-haveri-9a97342b7/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/Aamna2112" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:aamnazh21@gmail.com" class="social-link" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-image-glow"></div>
+                        <div class="hero-image">
+                            <img src="assets/profile.jpg" alt="Aamna Haveri" onerror="this.style.display='none'">
+                            <div class="hero-image-placeholder">
+                                <span class="placeholder-letter">A</span>
+                            </div>
+                        </div>
+                        <div class="floating-card card-1">
+                            <i class="fas fa-code"></i>
+                            <span>Web Dev</span>
+                        </div>
+                        <div class="floating-card card-2">
+                            <i class="fas fa-robot"></i>
+                            <span>AI/ML</span>
+                        </div>
+                        <div class="floating-card card-3">
+                            <i class="fas fa-database"></i>
+                            <span>Data</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator" aria-hidden="true">
+                <span>Scroll Down</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- ===== STATS SECTION ===== -->
+        <section class="stats section" aria-label="Statistics">
+            <div class="container stats-container">
+                <div class="stat-card glass" data-reveal>
+                    <div class="stat-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="stat-number" data-count="10">0</div>
+                    <div class="stat-label">Projects Built</div>
+                </div>
+                <div class="stat-card glass" data-reveal>
+                    <div class="stat-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="stat-number" data-count="8">0</div>
+                    <div class="stat-label">Technologies</div>
+                </div>
+                <div class="stat-card glass" data-reveal>
+                    <div class="stat-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="stat-number" data-count="3">0</div>
+                    <div class="stat-label">Certifications</div>
+                </div>
+                <div class="stat-card glass" data-reveal>
+                    <div class="stat-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="stat-number" data-count="2">0</div>
+                    <div class="stat-label">Years Learning</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT SECTION ===== -->
+        <section id="about" class="about section" aria-label="About me">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <span class="section-subtitle">About Me</span>
+                    <h2 class="section-title">Get to Know <span class="gradient-text">Me</span></h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-image-wrapper" data-reveal>
+                        <div class="about-image">
+                            <img src="assets/profile.jpg" alt="Aamna Haveri" onerror="this.style.display='none'">
+                            <div class="about-image-placeholder">
+                                <span>AH</span>
+                            </div>
+                        </div>
+                        <div class="about-shape"></div>
+                    </div>
+
+                    <div class="about-content" data-reveal>
+                        <p class="about-text">
+                            I am a passionate Computer Science student specializing in 
+                            <span class="highlight">Artificial Intelligence and Data Science</span>. 
+                            I enjoy solving problems, building real-world projects, learning new technologies, 
+                            and continuously improving my technical skills. I am looking for internship 
+                            opportunities in <span class="highlight">Software Development, AI/ML, and Data Science</span>.
+                        </p>
+
+                        <div class="about-cards">
+                            <div class="about-card glass">
+                                <div class="about-card-icon">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <h4>Education</h4>
+                                <p>B.Tech CSE (AI & Data Science)</p>
+                                <span class="about-card-sub">AMET University, Chennai | 2025-2029</span>
+                            </div>
+
+                            <div class="about-card glass">
+                                <div class="about-card-icon">
+                                    <i class="fas fa-briefcase"></i>
+                                </div>
+                                <h4>Experience</h4>
+                                <p>Currently Looking for Internship</p>
+                                <span class="about-card-sub">Open to Software Dev, AI/ML, Data Science roles</span>
+                            </div>
+                        </div>
+
+                        <div class="about-info">
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Hubli, Karnataka, India</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>aamnazh21@gmail.com</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-phone"></i>
+                                <span>+91 6366184417</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SKILLS SECTION ===== -->
+        <section id="skills" class="skills section" aria-label="Skills">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <span class="section-subtitle">Skills & Expertise</span>
+                    <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Programming Languages -->
+                    <div class="skill-category" data-reveal>
+                        <div class="skill-category-header">
+                            <i class="fas fa-terminal"></i>
+                            <h3>Programming</h3>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Python</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>C++</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>C</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="75"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Web Development -->
+                    <div class="skill-category" data-reveal>
+                        <div class="skill-category-header">
+                            <i class="fas fa-globe"></i>
+                            <h3>Web Development</h3>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML</span>
+                                    <span class="skill-percent">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="95"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>CSS</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>JavaScript</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="85"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-category" data-reveal>
+                        <div class="skill-category-header">
+                            <i class="fas fa-tools"></i>
+                            <h3>Tools & Platforms</h3>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Git & GitHub</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>VS Code</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Jupyter Notebook</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="80"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Core Subjects -->
+                    <div class="skill-category" data-reveal>
+                        <div class="skill-category-header">
+                            <i class="fas fa-book"></i>
+                            <h3>Core Subjects</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">DSA</span>
+                            <span class="skill-tag">OOP</span>
+                            <span class="skill-tag">DBMS</span>
+                            <span class="skill-tag">AI</span>
+                            <span class="skill-tag">ML Basics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PROJECTS SECTION ===== -->
+        <section id="projects" class="projects section" aria-label="Projects">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <span class="section-subtitle">My Work</span>
+                    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass" data-reveal>
+                        <div class="project-image">
+                            <img src="assets/project1.png" alt="Student Performance Prediction" onerror="this.style.display='none'">
+                            <div class="project-image-placeholder">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" target="_blank" class="project-link" aria-label="GitHub">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="project-link" aria-label="Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Student Performance Prediction</h3>
+                            <p class="project-description">
+                                Developed a machine learning model to predict student performance using Python, 
+                                Pandas, and Scikit-learn. Performed data preprocessing, feature engineering, 
+                                model training, and evaluation.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Pandas</span>
+                                <span class="tech-tag">Scikit-learn</span>
+                                <span class="tech-tag">ML</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" target="_blank" class="btn btn-sm btn-primary">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                                <a href="#" target="_blank" class="btn btn-sm btn-outline">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass" data-reveal>
+                        <div class="project-image">
+                            <img src="assets/project2.png" alt="Personal Portfolio Website" onerror="this.style.display='none'">
+                            <div class="project-image-placeholder">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" target="_blank" class="project-link" aria-label="GitHub">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="project-link" aria-label="Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Personal Portfolio Website</h3>
+                            <p class="project-description">
+                                Designed and developed a responsive portfolio website using HTML, CSS, and 
+                                JavaScript. Features include dark mode, animations, particle background, 
+                                and glassmorphism design.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Responsive</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" target="_blank" class="btn btn-sm btn-primary">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                                <a href="#" target="_blank" class="btn btn-sm btn-outline">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== RESUME SECTION ===== -->
+        <section id="resume" class="resume section" aria-label="Resume">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <span class="section-subtitle">Resume</span>
+                    <h2 class="section-title">My Professional <span class="gradient-text">Resume</span></h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <!-- Career Objective -->
+                <div class="resume-block glass" data-reveal>
+                    <div class="resume-block-header">
+                        <div class="resume-block-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>Career Objective</h3>
+                    </div>
+                    <p class="resume-block-text">
+                        Dedicated and enthusiastic second-year B.Tech Computer Science and Engineering (Artificial Intelligence & Data Science) student at AMET University seeking a <span class="highlight">Software Development/AI & Data Science Internship</span>. Passionate about problem-solving, programming, and building innovative solutions while gaining practical industry experience.
+                    </p>
+                </div>
+
+                <!-- Education -->
+                <div class="resume-block glass" data-reveal>
+                    <div class="resume-block-header">
+                        <div class="resume-block-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Education</h3>
+                    </div>
+                    <div class="resume-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-date">2025 – 2029</div>
+                                <h4>Bachelor of Technology (B.Tech)</h4>
+                                <p class="timeline-field">Computer Science & Engineering (AI & Data Science)</p>
+                                <p class="timeline-institution">AMET University, Chennai, Tamil Nadu</p>
+                                <div class="timeline-tags">
+                                    <span class="timeline-tag">2nd Year</span>
+                                    <span class="timeline-tag">Expected 2029</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical Skills (Compact Summary) -->
+                <div class="resume-block glass" data-reveal>
+                    <div class="resume-block-header">
+                        <div class="resume-block-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Technical Skills</h3>
+                    </div>
+                    <div class="resume-skills-grid">
+                        <div class="resume-skill-group">
+                            <h4><i class="fas fa-terminal"></i> Programming</h4>
+                            <div class="resume-skill-tags">
+                                <span class="resume-skill-tag">Python</span>
+                                <span class="resume-skill-tag">C++</span>
+                                <span class="resume-skill-tag">C (Basic)</span>
+                            </div>
+                        </div>
+                        <div class="resume-skill-group">
+                            <h4><i class="fas fa-globe"></i> Web Development</h4>
+                            <div class="resume-skill-tags">
+                                <span class="resume-skill-tag">HTML</span>
+                                <span class="resume-skill-tag">CSS</span>
+                                <span class="resume-skill-tag">JavaScript (Basic)</span>
+                            </div>
+                        </div>
+                        <div class="resume-skill-group">
+                            <h4><i class="fas fa-tools"></i> Tools & Platforms</h4>
+                            <div class="resume-skill-tags">
+                                <span class="resume-skill-tag">Git</span>
+                                <span class="resume-skill-tag">GitHub</span>
+                                <span class="resume-skill-tag">VS Code</span>
+                                <span class="resume-skill-tag">Jupyter Notebook</span>
+                            </div>
+                        </div>
+                        <div class="resume-skill-group">
+                            <h4><i class="fas fa-book"></i> Core Subjects</h4>
+                            <div class="resume-skill-tags">
+                                <span class="resume-skill-tag">Data Structures & Algorithms</span>
+                                <span class="resume-skill-tag">OOP</span>
+                                <span class="resume-skill-tag">DBMS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projects (Compact Summary) -->
+                <div class="resume-block glass" data-reveal>
+                    <div class="resume-block-header">
+                        <div class="resume-block-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <h3>Projects</h3>
+                    </div>
+                    <div class="resume-projects">
+                        <div class="resume-project-item">
+                            <div class="resume-project-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="resume-project-info">
+                                <h4>Student Performance Prediction</h4>
+                                <p>Developed a machine learning model to predict student performance. Performed data preprocessing, feature engineering, model training, and evaluation.</p>
+                                <div class="resume-skill-tags">
+                                    <span class="resume-skill-tag">Python</span>
+                                    <span class="resume-skill-tag">Pandas</span>
+                                    <span class="resume-skill-tag">Scikit-learn</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="resume-project-item">
+                            <div class="resume-project-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <div class="resume-project-info">
+                                <h4>Personal Portfolio Website</h4>
+                                <p>Designed and developed a responsive portfolio website showcasing projects, skills, and contact information with a user-friendly interface.</p>
+                                <div class="resume-skill-tags">
+                                    <span class="resume-skill-tag">HTML</span>
+                                    <span class="resume-skill-tag">CSS</span>
+                                    <span class="resume-skill-tag">JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="resume-block glass" data-reveal>
+                    <div class="resume-block-header">
+                        <div class="resume-block-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3>Certifications</h3>
+                    </div>
+                    <div class="resume-cert-grid">
+                        <div class="resume-cert-item">
+                            <div class="resume-cert-icon">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <h4>Python Programming</h4>
+                        </div>
+                        <div class="resume-cert-item">
+                            <div class="resume-cert-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h4>Introduction to Machine Learning</h4>
+                        </div>
+                        <div class="resume-cert-item">
+                            <div class="resume-cert-icon">
+                                <i class="fab fa-git-alt"></i>
+                            </div>
+                            <h4>Git & GitHub Basics</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements -->
+                <div class="resume-block glass" data-reveal>
+                    <div class="resume-block-header">
+                        <div class="resume-block-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Achievements</h3>
+                    </div>
+                    <ul class="resume-achievements">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>Regularly practice Data Structures and Algorithms to strengthen problem-solving skills.</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>Built academic projects using Python and web technologies showcasing practical application of skills.</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>Participated in technical workshops and coding activities to stay updated with industry trends.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Soft Skills & Languages -->
+                <div class="resume-row" data-reveal>
+                    <div class="resume-block glass resume-half">
+                        <div class="resume-block-header">
+                            <div class="resume-block-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3>Soft Skills</h3>
+                        </div>
+                        <div class="resume-soft-skills">
+                            <span class="resume-soft-skill">Problem Solving</span>
+                            <span class="resume-soft-skill">Communication</span>
+                            <span class="resume-soft-skill">Teamwork</span>
+                            <span class="resume-soft-skill">Adaptability</span>
+                            <span class="resume-soft-skill">Time Management</span>
+                        </div>
+                    </div>
+                    <div class="resume-block glass resume-half">
+                        <div class="resume-block-header">
+                            <div class="resume-block-icon">
+                                <i class="fas fa-language"></i>
+                            </div>
+                            <h3>Languages</h3>
+                        </div>
+                        <div class="resume-languages">
+                            <div class="resume-lang-item">
+                                <span class="resume-lang-name">English</span>
+                                <div class="resume-lang-bar">
+                                    <div class="resume-lang-progress" style="width: 90%"></div>
+                                </div>
+                                <span class="resume-lang-level">Fluent</span>
+                            </div>
+                            <div class="resume-lang-item">
+                                <span class="resume-lang-name">Kannada</span>
+                                <div class="resume-lang-bar">
+                                    <div class="resume-lang-progress" style="width: 100%"></div>
+                                </div>
+                                <span class="resume-lang-level">Native</span>
+                            </div>
+                            <div class="resume-lang-item">
+                                <span class="resume-lang-name">Hindi</span>
+                                <div class="resume-lang-bar">
+                                    <div class="resume-lang-progress" style="width: 80%"></div>
+                                </div>
+                                <span class="resume-lang-level">Advanced</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Download Resume -->
+                <div class="resume-download-wrapper" data-reveal>
+                    <div class="resume-card glass">
+                        <div class="resume-icon">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <h3>Ready to Work Together?</h3>
+                        <p>
+                            Download my complete resume to learn more about my skills, projects, and qualifications. 
+                            I'm actively seeking internship opportunities in <span class="highlight">Software Development, AI/ML, and Data Science</span>.
+                        </p>
+                        <div class="resume-details">
+                            <div class="resume-detail">
+                                <i class="fas fa-file"></i>
+                                <span>PDF Format</span>
+                            </div>
+                            <div class="resume-detail">
+                                <i class="fas fa-clock"></i>
+                                <span>Updated 2025</span>
+                            </div>
+                            <div class="resume-detail">
+                                <i class="fas fa-print"></i>
+                                <span>Print Ready</span>
+                            </div>
+                        </div>
+                        <a href="assets/resume.pdf" download class="btn btn-primary btn-lg">
+                            <i class="fas fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT SECTION ===== -->
+        <section id="contact" class="contact section" aria-label="Contact">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info" data-reveal>
+                        <div class="contact-card glass">
+                            <div class="contact-card-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h4>Location</h4>
+                            <p>Hubli, Karnataka, India</p>
+                        </div>
+
+                        <div class="contact-card glass">
+                            <div class="contact-card-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h4>Email</h4>
+                            <p>
+                                <a href="mailto:aamnazh21@gmail.com" class="contact-link">aamnazh21@gmail.com</a>
+                            </p>
+                        </div>
+
+                        <div class="contact-card glass">
+                            <div class="contact-card-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <h4>Phone</h4>
+                            <p>
+                                <a href="tel:+916366184417" class="contact-link">+91 6366184417</a>
+                            </p>
+                        </div>
+
+                        <div class="contact-card glass">
+                            <div class="contact-card-icon">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <h4>LinkedIn</h4>
+                            <p>
+                                <a href="https://www.linkedin.com/in/aamna-haveri-9a97342b7/" target="_blank" rel="noopener noreferrer" class="contact-link">
+                                    Aamna Haveri
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <form class="contact-form glass" id="contactForm" data-reveal novalidate>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" class="form-input" placeholder=" " required aria-required="true">
+                            <label for="name" class="form-label">Your Name</label>
+                            <span class="form-error" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" class="form-input" placeholder=" " required aria-required="true">
+                            <label for="email" class="form-label">Your Email</label>
+                            <span class="form-error" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" class="form-input" placeholder=" " required aria-required="true">
+                            <label for="subject" class="form-label">Subject</label>
+                            <span class="form-error" id="subjectError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" name="message" class="form-input form-textarea" placeholder=" " required aria-required="true"></textarea>
+                            <label for="message" class="form-label">Your Message</label>
+                            <span class="form-error" id="messageError"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                            <span class="btn-loader" id="btnLoader">
+                                <i class="fas fa-spinner fa-spin"></i>
+                            </span>
+                        </button>
+
+                        <div class="form-success" id="formSuccess">
+                            <i class="fas fa-check-circle"></i>
+                            <p>Thank you! Your message has been sent successfully.</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container footer-container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Aamna<span class="accent">.</span></h3>
+                    <p>B.Tech CSE (AI & Data Science) | AMET University</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-socials">
+                    <h4>Connect</h4>
+                    <div class="footer-social-links">
+                        <a href="https://www.linkedin.com/in/aamna-haveri-9a97342b7/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/Aamna2112" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:aamnazh21@gmail.com" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Aamna Haveri. All rights reserved.</p>
+                <p>Designed with <i class="fas fa-heart accent"></i> for amazing opportunities</p>
+            </div>
+        </div>
+
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </footer>
+
+    <!-- ========== FLOATING SOCIALS ========== -->
+    <div class="floating-socials" aria-label="Social links">
+        <a href="https://www.linkedin.com/in/aamna-haveri-9a97342b7/" target="_blank" rel="noopener noreferrer" class="float-social-link" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com/Aamna2112" target="_blank" rel="noopener noreferrer" class="float-social-link" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+        </a>
+        <a href="mailto:aamnazh21@gmail.com" class="float-social-link" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+        </a>
+    </div>
+
+    <!-- ========== SCRIPTS ========== -->
+    <script src="script.js"></script>
+</body>
+</html>
+
